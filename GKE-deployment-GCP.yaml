@@ -151,7 +151,7 @@ spec:
               echo "PostgreSQL is available!"
       containers:
         - name: backend
-          image: asia-northeast3-docker.pkg.dev/ssu-agent-vertex-509708/suntaechung-repo/todo-gemini-agent:prod
+          image: asia-northeast3-docker.pkg.dev/ssu-agent-vertex-12345/suntaechung-repo/todo-gemini-agent:main
           imagePullPolicy: Always
           ports:
             - containerPort: 3000
